@@ -3,7 +3,7 @@
 This tutorial shows how to use **Gemini Notebook** (renamed from NotebookLM in July 2026) to summarize papers, pull out supporting statements with citations, identify open questions, and find new papers. The worked example uses the topic **glycoproteomics in Alzheimer's disease** with published papers only.
 
 - **Tool:** Gemini Notebook (formerly NotebookLM), Google
-- **Version/plan:** Free plan, web app, accessed [December, 2026]
+- **Version/plan:** Free plan, web app, accessed December 2026
 - **Time to complete:** about 20 to 30 minutes
 
 ---
@@ -73,8 +73,8 @@ If the answer is too long, refine it instead of starting over:
 
 > Can you summarize this in 3-4 bullets instead?
 
-![Shortened summary, part 2](Images/prompt3-2.png)
-![Shortened summary, part 3](Images/prompt3-3.png)
+![Shortened summary, part 1](Images/prompt3-2.png)
+![Shortened summary, part 2](Images/prompt3-3.png)
 
 ### Step 9: Find new papers with Deep Research
 The papers uploaded for this example are a few years old, so some of the open questions they identify may have been addressed since. I had two goals: to see what developments have occurred in my niche (brain glycoproteomics in Alzheimer's disease), and to identify newer methods and findings from the broader field that could inform future research.
@@ -107,16 +107,18 @@ Before using any paper it found, look up its title or DOI in PubMed or Google Sc
 
 ## 3. Tips and pitfalls
 
-- **Be specific.** Prompts that name the claim or the comparison you want give better, better-cited answers than "summarize this."
-- **Refine with follow-ups.** You can shorten, reformat, or narrow an answer without re-running everything.
-- **Set a length for the output.** Without a limit, the summaries were very long. Asking for "3-4 bullets" made the answer noticeably shorter, so include a number of bullets or a length in your prompt.
-- **A citation is not proof.** The tool can misread or oversimplify a passage. Click through and confirm.
-- **Not every Deep Research source can be added to the notebook.** Some of the 24 cited papers could not be imported, so you will have to look those up manually (PubMed or Google Scholar) and confirm the paper is real before using it.
-- **Deep Research can list the same paper more than once.** Some papers appeared multiple times because each had a different URL, even though it was the same paper. Check for duplicates before adding sources.
-- **Deep Research does not recognize what you already uploaded.** It also suggested links to the papers I had uploaded at the start, so it could not tell they were already in the notebook. Compare the results against your source list.
-- **Auto-found papers need checking.** Deep Research results can include irrelevant, non-peer-reviewed, or hard-to-verify sources, so confirm each one exists and read the abstract.
-- **The tool only knows what is in the notebook.** If a key paper is missing from your sources, it will not appear in answers.
-- **Keep your own claims out of prompts.** Phrase requests around published background, not your unpublished results.
+- **Be specific.** Prompts that identify the claim, topic, or comparison you want produce more focused, better-cited answers than broad requests like "summarize this."
+- **Refine with follow-ups.** Ask Gemini Notebook to shorten, reformat, clarify, or narrow an answer rather than starting over.
+- **Specify the output length.** Without a limit, the summaries were very long. Setting one, such as "3-4 bullet points" or "under 200 words," made the answer noticeably shorter.
+- **Verify citations.** Citations make it easier to trace an answer to its source, but they don't guarantee accuracy. Click through and check the original passage.
+- **Distinguish evidence from interpretation.** Ask it to separate findings the authors explicitly report from its own interpretation or synthesis.
+- **Look for disagreements between papers.** Ask where studies contradict each other, use different methods, or reach different conclusions instead of assuming the literature agrees.
+- **Select relevant sources.** You don't always need every source checked. Narrowing the selection helps when comparing specific papers or investigating a particular question.
+- **Know what the notebook contains.** Gemini Notebook answers only from the sources in your notebook, so missing papers will not be reflected. Ask which questions the sources cannot answer and what additional evidence would be needed.
+- **Check publication dates.** Older papers may contain research gaps that have since been addressed. Consider whether newer studies change the picture.
+- **Check discovered sources.** Deep Research can return irrelevant, non-peer-reviewed, or hard-to-verify papers, and results may include duplicates, sources that can't be imported, or papers you already uploaded (see Step 10). Confirm each source exists and is relevant before adding it.
+- **Use neutral prompts.** Frame questions around published evidence rather than your own assumptions or unpublished findings. This avoids biasing the response and keeps unpublished work out of the tool.
+- **Treat generated outputs as starting points.** Reports, summaries, and audio overviews are useful for exploration but should not replace reading important papers yourself.
 
 ---
 
