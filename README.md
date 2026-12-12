@@ -113,9 +113,7 @@ Before using any paper it found, look up its title or DOI in PubMed or Google Sc
 - **Verify citations.** Citations make it easier to trace an answer to its source, but they don't guarantee accuracy. Click through and check the original passage.
 - **Distinguish evidence from interpretation.** Ask it to separate findings the authors explicitly report from its own interpretation or synthesis.
 - **Look for disagreements between papers.** Ask where studies contradict each other, use different methods, or reach different conclusions instead of assuming the literature agrees.
-- **Select relevant sources.** You don't always need every source checked. Narrowing the selection helps when comparing specific papers or investigating a particular question.
 - **Know what the notebook contains.** Gemini Notebook answers only from the sources in your notebook, so missing papers will not be reflected. Ask which questions the sources cannot answer and what additional evidence would be needed.
-- **Check publication dates.** Older papers may contain research gaps that have since been addressed. Consider whether newer studies change the picture.
 - **Check discovered sources.** Deep Research can return irrelevant, non-peer-reviewed, or hard-to-verify papers, and results may include duplicates, sources that can't be imported, or papers you already uploaded (see Step 10). Confirm each source exists and is relevant before adding it.
 - **Use neutral prompts.** Frame questions around published evidence rather than your own assumptions or unpublished findings. This avoids biasing the response and keeps unpublished work out of the tool.
 - **Treat generated outputs as starting points.** Reports, summaries, and audio overviews are useful for exploration but should not replace reading important papers yourself.
