@@ -2,9 +2,9 @@
 
 This tutorial shows how to use **Gemini Notebook** (renamed from NotebookLM in July 2026) to summarize papers, pull out supporting statements with citations, identify open questions, and find new papers. The worked example uses the topic **glycoproteomics in Alzheimer's disease** with published papers only.
 
-**Tool:** Gemini Notebook (formerly NotebookLM), Google
-**Version/plan:** Free plan, web app, accessed [December, 2026]
-**Time to complete:** about 20 to 30 minutes
+- **Tool:** Gemini Notebook (formerly NotebookLM), Google
+- **Version/plan:** Free plan, web app, accessed [December, 2026]
+- **Time to complete:** about 20 to 30 minutes
 
 ---
 
@@ -27,8 +27,8 @@ Click **Create new notebook**. The notebook is named after your sources, and you
 
 ### Step 2: Add your sources
 Click **Add sources** and upload PDFs or paste links. This example uses two published papers:
-- [Paper 1: Suttapitugsakul, Suttipong et al. “Glycoproteomics Landscape of Asymptomatic and Symptomatic Human Alzheimer's Disease Brain.” Molecular & cellular proteomics : MCP vol. 21,12 (2022): 100433. doi:10.1016/j.mcpro.2022.100433]
-- [Paper 2: Zhang, Qi, et al. "Integrative Glycoproteomics Reveals Protein N-Glycosylation Aberrations and Glycoproteomic Network Alterations in Alzheimer’s Disease." Science Advances, vol. 6, no. 40, Oct. 2020, p. eabc5802, doi:10.1126/sciadv.abc5802.]
+- Paper 1: Suttapitugsakul, Suttipong et al. "Glycoproteomics Landscape of Asymptomatic and Symptomatic Human Alzheimer's Disease Brain." Molecular & Cellular Proteomics, vol. 21, no. 12, 2022, p. 100433. doi:10.1016/j.mcpro.2022.100433
+- Paper 2: Zhang, Qi, et al. "Integrative Glycoproteomics Reveals Protein N-Glycosylation Aberrations and Glycoproteomic Network Alterations in Alzheimer's Disease." Science Advances, vol. 6, no. 40, 2020, p. eabc5802. doi:10.1126/sciadv.abc5802
 
 ![Adding sources](Images/add_sources.png)
 
@@ -73,11 +73,11 @@ If the answer is too long, refine it instead of starting over:
 
 > Can you summarize this in 3-4 bullets instead?
 
-![Open questions, part 2](Images/prompt3-2.png)
-![Open questions, part 3](Images/prompt3-3.png)
+![Shortened summary, part 2](Images/prompt3-2.png)
+![Shortened summary, part 3](Images/prompt3-3.png)
 
 ### Step 9: Find new papers with Deep Research
-The papers uploaded for this example are a few years old, so some of the open questions they identify may have been addressed since. I had two goals to explore developments in my niche as well as identify newer methods and findings from the broader field that could inform future research.
+The papers uploaded for this example are a few years old, so some of the open questions they identify may have been addressed since. I had two goals: to see what developments have occurred in my niche (brain glycoproteomics in Alzheimer's disease), and to identify newer methods and findings from the broader field that could inform future research.
 
 Use the web research feature (Fast Research or Deep Research) to look for newer literature. The prompt used:
 
@@ -95,6 +95,14 @@ Before using any paper it found, look up its title or DOI in PubMed or Google Sc
 
 ![Verify citations](Images/prompt4-5.png)
 
+**What I found when checking the Deep Research results:**
+
+- **Not every source can be added to the notebook.** Some of the 24 cited papers could not be imported, so you will have to look those up manually (PubMed or Google Scholar) and confirm the paper is real before using it.
+- **The same paper can be listed more than once.** Some papers appeared multiple times because each had a different URL, even though it was the same paper. Check for duplicates before adding sources.
+- **It does not recognize what you already uploaded.** It also suggested links to the papers I had uploaded at the start, so it could not tell they were already in the notebook. Compare the results against your source list.
+
+![Issues identified](Images/prompt4-3.png)
+
 ---
 
 ## 3. Tips and pitfalls
@@ -109,10 +117,6 @@ Before using any paper it found, look up its title or DOI in PubMed or Google Sc
 - **Auto-found papers need checking.** Deep Research results can include irrelevant, non-peer-reviewed, or hard-to-verify sources, so confirm each one exists and read the abstract.
 - **The tool only knows what is in the notebook.** If a key paper is missing from your sources, it will not appear in answers.
 - **Keep your own claims out of prompts.** Phrase requests around published background, not your unpublished results.
-
-![Issues identified](Images/prompt4-3.png)
-
-![Issues Identified](Images/prompt4-3.png)
 
 ---
 
