@@ -77,11 +77,13 @@ If the answer is too long, refine it instead of starting over:
 ![Open questions, part 3](Images/prompt3-3.png)
 
 ### Step 9: Find new papers with Deep Research
-Use the web research feature ("Fast Research" or "Deep Research"]) to search for new literature. The prompt used:
+The papers uploaded for this example are a few years old, so some of the open questions they identify may have been addressed since. I had two goals to explore developments in my niche as well as identify newer methods and findings from the broader field that could inform future research.
+
+Use the web research feature (Fast Research or Deep Research) to look for newer literature. The prompt used:
 
 > Find recent peer-reviewed papers on glycoproteomics in Alzheimer's disease that answer these limitations/questions.
 
-The tool searched the web and produced a report with **24 cited sources**. You can review the sources and add the ones you want to the notebook. The generated report summarizes all sources listed, providing a useful first pass before deciding which papers are worth adding as a citation to your manuscript.
+The tool searched the web and produced a report with **24 cited sources**. You can review the sources and add the ones you want to the notebook. The generated report summarizes all sources listed, providing a useful first pass before deciding which papers are worth citing in your manuscript.
 
 ![Deep Research step 1](Images/prompt4-1.png)
 ![Deep Research step 2](Images/prompt4-2.png)
@@ -89,7 +91,7 @@ The tool searched the web and produced a report with **24 cited sources**. You c
 
 
 ### Step 10: Check the new papers outside the tool
-Before using any paper it found, look up its title or DOI in PubMed or Google Scholar and confirm that it exists, that the authors and year are correct, and that it is relevant. [Add your results here, e.g. "I checked X of 24: Y were real and relevant, Z were off-topic or could not be verified."]
+Before using any paper it found, look up its title or DOI in PubMed or Google Scholar and confirm that it exists, that the authors and year are correct, and that it is relevant.
 
 ![Verify citations](Images/prompt4-5.png)
 
