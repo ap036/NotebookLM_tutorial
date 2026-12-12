@@ -1,2 +1,121 @@
-# NotebookLM_tutorial
-Tutorial on using NotebookLM for summarizing research papers and finding new ones
+# Tutorial: Literature Review with Gemini Notebook (formerly NotebookLM)
+
+This tutorial shows how to use **Gemini Notebook** (renamed from NotebookLM in July 2026) to summarize papers, pull out supporting statements with citations, identify open questions, and find new papers. The worked example uses the topic **glycoproteomics in Alzheimer's disease** with published papers only.
+
+**Tool:** Gemini Notebook (formerly NotebookLM), Google
+**Version/plan:** Free plan, web app, accessed [December, 2026]
+**Time to complete:** about 20 to 30 minutes
+
+---
+
+## 1. Setup
+
+1. Go to **notebook.google.com** (the old notebooklm.google.com address redirects) and sign in with a Google account.
+2. No installation, API key, or payment is needed on the free plan.
+3. Free plan limits: up to 100 notebooks and 50 sources per notebook. Limits can change, so check the [plans page](https://support.google.com/gemininotebook/answer/16213268).
+
+> **Privacy warning:** Do not upload any private data or unpublished work.
+
+---
+
+## 2. Worked example
+
+### Step 1: Create a notebook
+Click **Create new notebook**. The notebook is named after your sources, and you can rename it.
+
+![New notebook](Images/new_notebook.png)
+
+### Step 2: Add your sources
+Click **Add sources** and upload PDFs or paste links. This example uses two published papers:
+- [Paper 1: Suttapitugsakul, Suttipong et al. “Glycoproteomics Landscape of Asymptomatic and Symptomatic Human Alzheimer's Disease Brain.” Molecular & cellular proteomics : MCP vol. 21,12 (2022): 100433. doi:10.1016/j.mcpro.2022.100433]
+- [Paper 2: Zhang, Qi, et al. "Integrative Glycoproteomics Reveals Protein N-Glycosylation Aberrations and Glycoproteomic Network Alterations in Alzheimer’s Disease." Science Advances, vol. 6, no. 40, Oct. 2020, p. eabc5802, doi:10.1126/sciadv.abc5802.]
+
+![Adding sources](Images/add_sources.png)
+
+### Step 3: Review the automatic summary
+Once the sources are added, Gemini Notebook generates an overview of them automatically. This is a quick way to check that it read the right papers before you ask anything.
+
+![Automatic summary](Images/auto_summary.png)
+
+### Step 4: Summarize and compare the sources
+In the chat box, enter:
+
+> Summarize the main findings in each source and compare and contrast the two methods used.
+
+The answer includes numbered citations. Each number links to the passage it came from.
+
+![Summary and comparison, part 1](Images/prompt1-1.png)
+![Summary and comparison, part 2](Images/prompt1-2.png)
+![Summary and comparison, part 3](Images/prompt1-4.png)
+![Summary and comparison, part 4](Images/prompt1-6.png)
+
+### Step 5: Find supporting statements for a claim
+Ask for evidence for a published, general claim:
+
+> Find statements in these sources that support the claim that glycosylation affects APP and downstream amyloid pathogenesis, and cite them.
+
+![Supporting statements, part 1](Images/prompt2-1.png)
+
+### Step 6: Verify the citations
+Click a citation number. The source panel opens and highlights the passage used. Check that the passage actually says what the answer claims. Do this for every statement you plan to cite in your own writing.
+
+![Citation opened to the source passage](Images/prompt2-2.png)
+
+### Step 7: Identify open questions
+Ask what the papers say is still unresolved:
+
+> What questions do these papers say remain unanswered?
+
+![Open questions, part 1](Images/prompt3-1.png)
+
+### Step 8: Shorten the output with a follow-up
+If the answer is too long, refine it instead of starting over:
+
+> Can you summarize this in 3-4 bullets instead?
+
+![Open questions, part 2](Images/prompt3-2.png)
+![Open questions, part 3](Images/prompt3-3.png)
+
+### Step 9: Find new papers with Deep Research
+Use the web research feature ("Fast Research" or "Deep Research"]) to search for new literature. The prompt used:
+
+> Find recent peer-reviewed papers on glycoproteomics in Alzheimer's disease that answer these limitations/questions.
+
+The tool searched the web and produced a report with **24 cited sources**. You can review the sources and add the ones you want to the notebook. The generated report summarizes all sources listed, providing a useful first pass before deciding which papers are worth adding as a citation to your manuscript.
+
+![Deep Research step 1](Images/prompt4-1.png)
+![Deep Research step 2](Images/prompt4-2.png)
+![Deep Research Report](Images/prompt4-4.png)
+
+
+### Step 10: Check the new papers outside the tool
+Before using any paper it found, look up its title or DOI in PubMed or Google Scholar and confirm that it exists, that the authors and year are correct, and that it is relevant. [Add your results here, e.g. "I checked X of 24: Y were real and relevant, Z were off-topic or could not be verified."]
+
+![Verify citations](Images/prompt4-5.png)
+
+---
+
+## 3. Tips and pitfalls
+
+- **Be specific.** Prompts that name the claim or the comparison you want give better, better-cited answers than "summarize this."
+- **Refine with follow-ups.** You can shorten, reformat, or narrow an answer without re-running everything.
+- **Set a length for the output.** Without a limit, the summaries were very long. Asking for "3-4 bullets" made the answer noticeably shorter, so include a number of bullets or a length in your prompt.
+- **A citation is not proof.** The tool can misread or oversimplify a passage. Click through and confirm.
+- **Not every Deep Research source can be added to the notebook.** Some of the 24 cited papers could not be imported, so you will have to look those up manually (PubMed or Google Scholar) and confirm the paper is real before using it.
+- **Deep Research can list the same paper more than once.** Some papers appeared multiple times because each had a different URL, even though it was the same paper. Check for duplicates before adding sources.
+- **Deep Research does not recognize what you already uploaded.** It also suggested links to the papers I had uploaded at the start, so it could not tell they were already in the notebook. Compare the results against your source list.
+- **Auto-found papers need checking.** Deep Research results can include irrelevant, non-peer-reviewed, or hard-to-verify sources, so confirm each one exists and read the abstract.
+- **The tool only knows what is in the notebook.** If a key paper is missing from your sources, it will not appear in answers.
+- **Keep your own claims out of prompts.** Phrase requests around published background, not your unpublished results.
+
+![Issues identified](Images/prompt4-3.png)
+
+![Issues Identified](Images/prompt4-3.png)
+
+---
+
+## 4. References
+
+- Google. *NotebookLM is now Gemini Notebook.* https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/
+- Google. *Learn about Gemini Notebook's plans.* https://support.google.com/gemininotebook/answer/16213268
+- Google. *Gemini Notebook Help Center.* https://support.google.com/gemininotebook
